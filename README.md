@@ -1,8 +1,9 @@
 # git without git
 
-`git reset --hard` deletes three commits, and a whole city goes with them. In the
-video we bring them back with 81 lines of JavaScript and **without calling git**:
-we open the `.git` folder and read what's inside.
+`git reset --hard` deletes three commits, and a whole city goes with them. In
+[the video](https://youtu.be/_zPTuub53y0) we bring them back with 81 lines of
+JavaScript and **without calling git**: we open the `.git` folder and read what's
+inside.
 
 This is everything you need to follow along.
 
